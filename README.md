@@ -61,9 +61,9 @@ It ships as:
 Requires Node.js 20 or later. The package is ESM-only.
 
 ```bash
-npm install github:hsborges-msr/geocoder
+npm install github:hsborges/geocoder
 # or
-yarn add github:hsborges-msr/geocoder
+yarn add github:hsborges/geocoder
 ```
 
 ## Quick start
@@ -284,8 +284,8 @@ Run `geocoder --help` or `geocoder bulk --help` for the full list.
 ## Docker
 
 ```bash
-docker build -t hsborges-msr/geocoder .
-docker run --rm -p 8080:8080 -v geocoder-cache:/app/.cache hsborges-msr/geocoder
+docker build -t hsborges/geocoder .
+docker run --rm -p 8080:8080 -v geocoder-cache:/app/.cache hsborges/geocoder
 ```
 
 The image runs as the unprivileged `node` user, listens on `0.0.0.0:8080`,

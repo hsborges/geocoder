@@ -3,12 +3,12 @@
   "version": "6.0.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hsborges-msr/geocoder.git",
+    "url": "https://github.com/hsborges/geocoder.git",
     "directory": "packages/core"
   },
-  "homepage": "https://github.com/hsborges-msr/geocoder#readme",
+  "homepage": "https://github.com/hsborges/geocoder#readme",
   "bugs": {
-    "url": "https://github.com/hsborges-msr/geocoder/issues"
+    "url": "https://github.com/hsborges/geocoder/issues"
   },
   "main": "./dist/index.js",
   "exports": "./dist/index.js",

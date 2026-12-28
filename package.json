@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hsborges-msr/geocoder.git"
+    "url": "https://github.com/hsborges/geocoder.git"
   },
   "main": "./packages/core/dist/index.js",
   "exports": "./packages/core/dist/index.js",

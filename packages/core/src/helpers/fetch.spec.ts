@@ -31,7 +31,7 @@ describe('fetch helper', () => {
     it('sends the default User-Agent', async () => {
       const scope = nock('https://api.example.com', {
         reqheaders: {
-          'user-agent': 'hsborges-msr-geocoder (+https://github.com/hsborges-msr/geocoder)'
+          'user-agent': 'hsborges-msr-geocoder (+https://github.com/hsborges/geocoder)'
         }
       })
         .get('/ua')

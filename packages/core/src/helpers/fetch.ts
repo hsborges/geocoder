@@ -106,7 +106,7 @@ export default function <T>(url: string | URL, options?: FetchOptions) {
 
   const headers = new Headers(providedHeaders);
   if (!headers.has('User-Agent'))
-    headers.set('User-Agent', 'hsborges-msr-geocoder (+https://github.com/hsborges-msr/geocoder)');
+    headers.set('User-Agent', 'hsborges-msr-geocoder (+https://github.com/hsborges/geocoder)');
 
   return fetch<T>(url, {
     ...requestOptions,
